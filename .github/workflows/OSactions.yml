@@ -1,0 +1,14 @@
+name: Kernel Info Workflow
+on: workflow_dispatch
+jobs:
+  fetch-kernel-info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print current date and system info
+        run: |
+          echo "Workflow started on: $(date)"
+          echo "System information:"
+          uname -a
+          echo
+          echo "Kernel version details:"
+          cat /proc/version
